@@ -10,11 +10,12 @@ function ktWIN(array){
         [2,4,6],
     ];
 
-    for( i=0;i<listThang.length;i++){
+    for(let i=0;i<listThang.length;i++){
         const [a,b,c]=listThang[i];
-        if(array[a]===array[b] && array[a]===array[c]){
-            return array[a];
+        if( (array[a]==='x' && array[a]===array[b] && array[a]===array[c]) || (array[a]==='o' && array[a]===array[b] && array[a]===array[c]) ){
+            return true;
         }
     }
-    return "null";
+    return false;
 }
+export default ktWIN;

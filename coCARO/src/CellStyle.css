@@ -1,3 +1,17 @@
 .game_cell{
     border: 1px solid blueviolet;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     font-family: "Merienda", cursive;
+  font-size: 80px;
+  color: aqua;
+  background-color: rgb(106, 108, 110);
+ box-shadow: 1px 1px 2px 2px blueviolet;
+}
+.game_cell.o{
+    color: brown;
+}
+.game_cell.o_win,.game_cell.x_win{
+    background-color:greenyellow;
 }
